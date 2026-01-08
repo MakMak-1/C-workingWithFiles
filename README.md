@@ -1,0 +1,1 @@
+This project is a Windows-based command-line application designed to manage file records stored in binary format. It allows users to create, edit, sort, and manage region data (name, area, and population) with built-in data validation and file integrity checks.
